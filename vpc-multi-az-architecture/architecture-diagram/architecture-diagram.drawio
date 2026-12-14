@@ -1,6 +1,6 @@
 <mxfile host="app.diagrams.net">
   <diagram name="Page-1" id="YF2_xh8M_wIhYHTMx5xu">
-    <mxGraphModel dx="1272" dy="1735" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+    <mxGraphModel dx="1408" dy="1803" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
       <root>
         <mxCell id="0" />
         <mxCell id="1" parent="0" />
@@ -85,7 +85,7 @@
         <mxCell id="vH9a5tMTHwW-CUa5RwNr-15" parent="vH9a5tMTHwW-CUa5RwNr-4" style="sketch=0;points=[[0,0,0],[0.25,0,0],[0.5,0,0],[0.75,0,0],[1,0,0],[0,1,0],[0.25,1,0],[0.5,1,0],[0.75,1,0],[1,1,0],[0,0.25,0],[0,0.5,0],[0,0.75,0],[1,0.25,0],[1,0.5,0],[1,0.75,0]];outlineConnect=0;fontColor=#232F3E;fillColor=#ED7100;strokeColor=#ffffff;dashed=0;verticalLabelPosition=bottom;verticalAlign=top;align=center;html=1;fontSize=12;fontStyle=0;aspect=fixed;shape=mxgraph.aws4.resourceIcon;resIcon=mxgraph.aws4.ec2;" value="" vertex="1">
           <mxGeometry height="40" width="40" x="456.25" y="190" as="geometry" />
         </mxCell>
-        <mxCell id="vH9a5tMTHwW-CUa5RwNr-147" parent="vH9a5tMTHwW-CUa5RwNr-4" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=9;" value="Internet Gateway" vertex="1">
+        <mxCell id="vH9a5tMTHwW-CUa5RwNr-147" parent="vH9a5tMTHwW-CUa5RwNr-4" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;fontSize=9;" value="NAT Gateway" vertex="1">
           <mxGeometry height="30" width="100" x="150.25" y="220" as="geometry" />
         </mxCell>
         <mxCell id="yhMAIk6YmoqeNa1G6Irw-2" parent="vH9a5tMTHwW-CUa5RwNr-4" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;color: rgb(255, 153, 51);&quot;&gt;Web Server 1&lt;/span&gt;" vertex="1">
