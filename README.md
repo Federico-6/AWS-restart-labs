@@ -42,4 +42,3 @@ This project builds a Virtual Private Cloud (VPC) with public and private subnet
 - Each AWS project folder contains its own instructions and supporting files where available.
 - Some projects were completed in a guided lab environment and may depend on resources that were already provided.
 - Running these projects in your own AWS account may create charges. Review the resources you create and remove them when you finish testing.
-- Do not commit AWS access keys, passwords, database credentials, or other secrets to the repository.
